@@ -1,0 +1,24 @@
+{
+  "deals": {
+    "chinese":[
+      {"name":"CHAWMEEN","price":"RS: 999","image":"./assests/chawmen.jpg"},
+      {"name":"CHICKEN MANCHURIYAN","price":"RS: 799","image":"./assests/chiken manchuriya.jpg"},
+      {"name":"CHICKEN SHASHLIK","price":"RS: 999","image":"./assests/shahsh lik.jpg"},
+      {"name":"CHILLY CHICKEN DRY","price":"RS: 1000","image":"./assests/ramen korean.jpg"},
+      {"name":"FRIED RISE","price":"RS: 1000","image":"./assests/fried rise.jpg"},
+      {"name":"CHINESE SOUP","price":"RS: 1000","image":"./assests/chinese soup.jpg"},
+      {"name":"HOTPOT","price":"RS: 1000","image":"./assests/hotpot.jpg"},
+      {"name":"DUMPLINGS","price":"RS: 1000","image":"./assests/dumplings.jpg"}
+    ],
+    "koreans":[
+      {"name":"RAMEEN","price":"RS: 799","image":"./assests/ramen korean.jpg"},
+      {"name":"CHIKKY BITES","price":"RS: 799","image":"./assests/chiky bites.jpg"},
+      {"name":"KIMCHI","price":"RS: 799","image":"./assests/kimchi.jpg"},
+      {"name":"KOREAN FRIED CHICKEN","price":"RS: 799","image":"./assests/fried chicken.jpg"},
+      {"name":"KOREAN B.B.Q","price":"RS: 799","image":"./assests/korean bbq.jpg"},
+      {"name":"KOREAN HOT WINGS","price":"RS: 799","image":"./assests/korean hot wings.jpg"},
+      {"name":"KOREAN LOADED FRIES","price":"RS: 799","image":"./assests/korean loaded fries.jpg"},
+      {"name":"KOREAN RICE","price":"RS: 799","image":"./assests/korean rice.jpg"}
+    ]
+  }
+}

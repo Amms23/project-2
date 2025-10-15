@@ -1,0 +1,28 @@
+/* 🍔 Food Slider Styles */
+#foodSlider img {
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid maroon;
+  transition: transform 0.3s ease;
+}
+
+#foodSlider img:hover {
+  transform: scale(1.05);
+}
+
+#foodSlider h5 {
+  font-family: cursive;
+  color: maroon;
+  font-weight: bold;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+@media (max-width: 768px) {
+  #foodSlider img {
+    height: 150px;
+  }
+}
